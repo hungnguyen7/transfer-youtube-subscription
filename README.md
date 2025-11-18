@@ -35,4 +35,3 @@ python3 transfer_youtube_subscription.py
 
 -   **"Could not find --data-raw"**: Copy the entire cURL command
 -   **"Session expired"**: Recapture fresh cURL (repeat step 2)
--   **HTTP 429**: Rate limited, wait and retry
